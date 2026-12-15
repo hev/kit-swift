@@ -1,0 +1,21 @@
+Kit Swift SDK — Source-Available Evaluation License
+Draft for review · December 2026
+
+Copyright 2026. All rights reserved.
+
+The copyright holder grants you a nonexclusive, nontransferable right to
+inspect, download, build, run and modify this SDK locally solely for internal
+evaluation. Keep this notice with all copies. You may test the SDK against
+your own Kit installation using non-production workloads.
+
+You need a separate written license from the copyright holder before using
+this SDK or a modified version in production, operating a service with it,
+or distributing source, binaries or applications that incorporate it.
+No sublicensing, redistribution or public hosting is permitted under this
+evaluation license. Contact the publisher for production and distribution
+terms. No trademark rights are granted.
+
+This evaluation license ends if you violate its terms. On termination,
+stop using the SDK and remove copies held under this license. The SDK is
+provided as is, without warranty. These terms apply only to the Swift SDK.
+Separate products and dependencies retain their own terms.
